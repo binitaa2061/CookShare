@@ -1,33 +1,36 @@
-@import "tailwindcss";
-@import "@fontsource-variable/dm-sans";
-@import "@fontsource-variable/playfair-display";
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans';
+@import '@fontsource-variable/playfair-display';
 
 @theme {
   /* Surfaces */
-  --color-canvas: #FFF8F0;
-  --color-surface: #F8EBDD;
+  --color-canvas: #fff8f0;
+  --color-surface: #f8ebdd;
 
   /* Brand */
-  --color-primary: #E9823A;
-  --color-primary-dark: #C9682B;
-  --color-primary-light: #F4B183;
+  --color-primary: #e9823a;
+  --color-primary-dark: #c9682b;
+  --color-primary-light: #f4b183;
 
   /* Text and lines */
-  --color-ink: #3B2A20;
-  --color-ink-muted: #806F62;
-  --color-line: #EADDCF;
+  --color-ink: #3b2a20;
+  --color-ink-muted: #806f62;
+  --color-line: #eaddcf;
 
   /* Fonts */
-  --font-sans: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Playfair Display Variable", ui-serif, Georgia, serif;
+  --font-sans: 'DM Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Playfair Display Variable', ui-serif, Georgia, serif;
 }
 
 @layer base {
   body {
-    @apply bg-canvas text-ink font-sans antialiased;
+    @apply bg-canvas font-sans text-ink antialiased;
   }
 
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     @apply font-heading text-ink;
   }
 }
