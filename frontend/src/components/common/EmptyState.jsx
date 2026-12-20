@@ -1,7 +1,6 @@
 import Button from './Button'
 
-// Shown when a section has no records yet. Reused on every list page.
-function EmptyState({ title, message, actionLabel, actionTo }) {
+function EmptyState({ title, message, actionLabel, actionTo, children }) {
   return (
     <div className="rounded-lg border border-dashed border-line bg-card px-6 py-12 text-center">
       <h3 className="font-heading text-xl font-semibold">{title}</h3>
@@ -11,6 +10,7 @@ function EmptyState({ title, message, actionLabel, actionTo }) {
           {actionLabel}
         </Button>
       )}
+      {children && <div className="mt-6">{children}</div>}
     </div>
   )
 }
