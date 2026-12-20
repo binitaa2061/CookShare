@@ -1,12 +1,7 @@
-// src/pages/Home/Home.jsx
-import PageContainer from '../../components/layout/PageContainer'
+import HeroSection from './HeroSection'
 
 function Home() {
-  return (
-    <PageContainer className="py-16">
-      <h1 className="text-4xl font-semibold">Home</h1>
-    </PageContainer>
-  )
+  return <HeroSection />
 }
 
 export default Home
