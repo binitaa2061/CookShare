@@ -1,13 +1,16 @@
 import HeroSection from './HeroSection'
 import FeaturedSection from './FeaturedSection'
+import CategoriesSection from './CategoriesSection'
+import PopularRecentSection from './PopularRecentSection'
 
+// Empty lists until the API exists
 function Home() {
-  // No backend yet, so there are no recipes to pass in. An empty list is "no data", not fake data.
-  // In the integration phase this comes from the API.
   return (
     <>
       <HeroSection />
       <FeaturedSection recipes={[]} isLoading={false} />
+      <CategoriesSection categories={[]} isLoading={false} />
+      <PopularRecentSection popular={[]} recent={[]} isLoading={false} />
     </>
   )
 }
